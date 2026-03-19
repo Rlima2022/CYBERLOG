@@ -1,7 +1,5 @@
 # 🔐 CyberLog
 
-# 🔐 CyberLog
-
 Sistema de monitoramento de logs com foco em segurança, desenvolvido em Python.
 
 ---
